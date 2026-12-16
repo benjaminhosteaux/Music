@@ -1,0 +1,16 @@
+[
+  { "id": "pop-axis", "name": "I – V – vi – IV (pop)", "degrees": "I V vi IV", "beatsPerChord": 4, "styles": "pop, rock, chanson", "description": "La progression la plus répandue de la pop actuelle." },
+  { "id": "doo-wop", "name": "I – vi – IV – V (années 50)", "degrees": "I vi IV V", "beatsPerChord": 4, "styles": "doo-wop, rock'n'roll, ballade", "description": "Typique des ballades des années 50 et 60." },
+  { "id": "pop-mineur", "name": "vi – IV – I – V", "degrees": "vi IV I V", "beatsPerChord": 4, "styles": "pop, rock", "description": "Les mêmes accords que I–V–vi–IV, mais en partant du vi : couleur plus mélancolique." },
+  { "id": "folk-rock", "name": "I – IV – V – I", "degrees": "I IV V I", "beatsPerChord": 4, "styles": "folk, country, rock", "description": "La base : repos (I), éloignement (IV), tension (V), retour (I)." },
+  { "id": "pachelbel", "name": "Canon de Pachelbel", "degrees": "I V vi iii IV I IV V", "beatsPerChord": 2, "styles": "classique, pop", "description": "Progression du Canon en ré de Pachelbel (XVIIe siècle), très reprise en pop." },
+  { "id": "rock-mixo", "name": "I – ♭VII – IV – I (rock)", "degrees": "I bVII IV I", "beatsPerChord": 4, "styles": "rock, hard rock", "description": "Le ♭VII emprunté au mode mixolydien donne un son rock." },
+  { "id": "blues-12", "name": "Blues 12 mesures", "degrees": "I7 I7 I7 I7 IV7 IV7 I7 I7 V7 IV7 I7 V7", "beatsPerChord": 4, "styles": "blues, rock'n'roll, jazz", "description": "4 mesures de I, 2 de IV, 2 de I, puis V – IV – I – V (turnaround)." },
+  { "id": "jazz-251", "name": "ii – V – I (jazz)", "degrees": "ii7 V7 Imaj7 Imaj7", "beatsPerChord": 4, "styles": "jazz, bossa nova", "description": "L'enchaînement de base du jazz." },
+  { "id": "jazz-turnaround", "name": "I – vi – ii – V (turnaround)", "degrees": "Imaj7 vi7 ii7 V7", "beatsPerChord": 4, "styles": "jazz, swing", "description": "Boucle classique pour revenir à la tonique." },
+  { "id": "jazz-251-mineur", "name": "ii – V – i mineur", "degrees": "iiø7 V7 i7 i7", "beatsPerChord": 4, "styles": "jazz, bossa nova", "description": "Version mineure du ii–V–I, avec un ii demi-diminué." },
+  { "id": "andalouse", "name": "Cadence andalouse", "degrees": "i bVII bVI V", "beatsPerChord": 4, "styles": "flamenco, rock", "description": "Descente typique du flamenco. Choisis le mode mineur (ex. La mineur : Lam – Sol – Fa – Mi)." },
+  { "id": "epique", "name": "i – ♭VI – ♭III – ♭VII (épique)", "degrees": "i bVI bIII bVII", "beatsPerChord": 4, "styles": "pop, metal, musique de film", "description": "Boucle mineure très utilisée pour un son épique." },
+  { "id": "mineur-classique", "name": "i – iv – V – i", "degrees": "i iv V i", "beatsPerChord": 4, "styles": "classique, folk, metal", "description": "Le V majeur vient de la gamme mineure harmonique et renforce le retour vers i." },
+  { "id": "funk-dorien", "name": "i7 – IV7 (funk / dorien)", "degrees": "i7 IV7", "beatsPerChord": 8, "styles": "funk, soul, jazz-rock", "description": "Vamp sur deux accords qui sonne en mode dorien." }
+]

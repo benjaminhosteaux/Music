@@ -1,0 +1,306 @@
+[
+  {
+    "id": "cordes-a-vide",
+    "title": "1. Les cordes à vide",
+    "summary": "Le nom des 6 cordes de la guitare.",
+    "content": [
+      "<p>En accordage standard, les six cordes donnent, de la plus grave (la plus épaisse) à la plus aiguë : <b>Mi – La – Ré – Sol – Si – Mi</b>. En notation anglaise : E A D G B E.</p>",
+      "<p>On numérote les cordes à partir de la plus aiguë : la <b>1re corde</b> est le Mi aigu, la <b>6e corde</b> est le Mi grave.</p>",
+      "<p>Sur le manche affiché, la corde grave est en bas, comme sur une tablature.</p>"
+    ],
+    "exercise": {
+      "type": "manche",
+      "view": "quiz",
+      "instructions": "Une case est indiquée sur le manche : donne le nom de la note.",
+      "config": {
+        "mode": "name",
+        "minFret": 0,
+        "maxFret": 0,
+        "strings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "goal": 8
+    }
+  },
+  {
+    "id": "notes-naturelles",
+    "title": "2. Notes naturelles et demi-tons",
+    "summary": "Do Ré Mi Fa Sol La Si sur les cordes graves.",
+    "content": [
+      "<p>Chaque case de la guitare correspond à un <b>demi-ton</b>. Entre deux notes naturelles voisines, il y a un ton (2 cases), <b>sauf entre Mi–Fa et Si–Do</b> : un demi-ton seulement (1 case).</p>",
+      "<p>Sur la corde de Mi grave : Mi (0), Fa (1), Sol (3), La (5), Si (7), Do (8), Ré (10), Mi (12).</p>",
+      "<p>Sur la corde de La : La (0), Si (2), Do (3), Ré (5), Mi (7), Fa (8), Sol (10), La (12).</p>"
+    ],
+    "exercise": {
+      "type": "tab",
+      "instructions": "Lis la case sur la tablature et donne la note (cordes de Mi grave et de La, cases 0 à 5).",
+      "config": {
+        "mode": "tab2note",
+        "strings": [
+          0,
+          1
+        ],
+        "minFret": 0,
+        "maxFret": 5,
+        "naturalsOnly": true
+      },
+      "goal": 10
+    }
+  },
+  {
+    "id": "lire-tab",
+    "title": "3. Lire une tablature",
+    "summary": "Lignes, cases et sens de lecture.",
+    "content": [
+      "<p>Une tablature a <b>six lignes</b>, une par corde. La ligne du <b>haut</b> est la 1re corde (Mi aigu), celle du <b>bas</b> la 6e corde (Mi grave).</p>",
+      "<p>Le chiffre indique la <b>case</b> à jouer ; <b>0</b> veut dire corde à vide. On lit de gauche à droite. Des chiffres alignés verticalement se jouent en même temps.</p>",
+      "<p>La tablature dit <i>où</i> jouer mais rarement <i>quand</i> : le rythme est souvent donné par une partition ou par l’écoute.</p>"
+    ],
+    "exercise": {
+      "type": "tab",
+      "instructions": "Donne les notes de chaque riff dans l’ordre (toutes les cordes, cases 0 à 3).",
+      "config": {
+        "mode": "riff",
+        "strings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "minFret": 0,
+        "maxFret": 3,
+        "naturalsOnly": true
+      },
+      "goal": 12
+    }
+  },
+  {
+    "id": "dieses-bemols",
+    "title": "4. Dièses, bémols et case 12",
+    "summary": "Les notes altérées et l’octave.",
+    "content": [
+      "<p>Le <b>dièse</b> (♯) monte une note d’un demi-ton (une case vers le corps de la guitare), le <b>bémol</b> (♭) la descend d’un demi-ton. Do♯ et Ré♭ sont la même touche : on parle d’<b>enharmonie</b>.</p>",
+      "<p>La <b>case 12</b> donne la même note que la corde à vide, une octave plus haut. Après la case 12, tout se répète.</p>",
+      "<p>Repère utile : la case 5 d’une corde donne la note de la corde à vide suivante (plus aiguë), sauf sur la corde de Sol où c’est la case 4 qui donne Si.</p>"
+    ],
+    "exercise": {
+      "type": "tab",
+      "instructions": "Toutes les cordes, cases 0 à 12, avec les notes altérées.",
+      "config": {
+        "mode": "tab2note",
+        "strings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "minFret": 0,
+        "maxFret": 12,
+        "naturalsOnly": false
+      },
+      "goal": 15
+    }
+  },
+  {
+    "id": "intervalles-1",
+    "title": "5. Oreille : premiers intervalles",
+    "summary": "Tierce majeure, quinte et octave.",
+    "content": [
+      "<p>Un <b>intervalle</b> est la distance entre deux notes, comptée en demi-tons (en cases sur une même corde).</p>",
+      "<p><b>Tierce majeure</b> : 4 demi-tons (Do → Mi), son lumineux. <b>Quinte juste</b> : 7 demi-tons (Do → Sol), son stable et « creux », celui du power chord. <b>Octave</b> : 12 demi-tons (Do → Do), la même note plus haut.</p>",
+      "<p>Écoute plusieurs fois avant de répondre. Chante la seconde note dans ta tête.</p>"
+    ],
+    "exercise": {
+      "type": "ear",
+      "instructions": "Écoute l’intervalle montant et choisis la bonne réponse.",
+      "config": {
+        "mode": "intervals",
+        "intervals": [
+          4,
+          7,
+          12
+        ],
+        "direction": "up"
+      },
+      "goal": 10
+    }
+  },
+  {
+    "id": "majeur-mineur",
+    "title": "6. Accord majeur ou mineur ?",
+    "summary": "La tierce qui change tout.",
+    "content": [
+      "<p>Un accord de base (triade) empile trois notes : la <b>fondamentale</b>, la <b>tierce</b> et la <b>quinte</b>.</p>",
+      "<p><b>Majeur</b> = tierce majeure (4 demi-tons) + quinte juste : Do – Mi – Sol. <b>Mineur</b> = tierce mineure (3 demi-tons) + quinte juste : Do – Mi♭ – Sol.</p>",
+      "<p>Seule la tierce change. À l’oreille, le majeur paraît plus clair, le mineur plus sombre.</p>"
+    ],
+    "exercise": {
+      "type": "ear",
+      "instructions": "Écoute l’accord et dis s’il est majeur ou mineur.",
+      "config": {
+        "mode": "chords",
+        "chords": [
+          "maj",
+          "min"
+        ],
+        "chordStyle": "strum"
+      },
+      "goal": 10
+    }
+  },
+  {
+    "id": "gamme-majeure",
+    "title": "7. Gamme majeure et champ harmonique",
+    "summary": "Les 7 accords d’une tonalité.",
+    "content": [
+      "<p>La gamme majeure suit la formule <span class=\"formula\">T – T – ½ – T – T – T – ½</span> (T = ton, ½ = demi-ton). En Do : Do Ré Mi Fa Sol La Si.</p>",
+      "<p>En empilant des tierces sur chaque note de la gamme, on obtient 7 accords, notés en chiffres romains : <b>I ii iii IV V vi vii°</b>. Majuscule = majeur, minuscule = mineur, ° = diminué.</p>",
+      "<p>En Sol majeur : Sol, Lam, Sim, Do, Ré, Mim, Fa♯°. Les accords <b>I, IV et V</b> sont les plus utilisés.</p>"
+    ],
+    "exercise": {
+      "type": "progression",
+      "instructions": "Lance la lecture de I – IV – V – I en Sol et joue les accords en même temps. Monte le tempo quand c’est fluide.",
+      "config": {
+        "tonic": 7,
+        "mode": "major",
+        "progression": "folk-rock",
+        "tempo": 70,
+        "pattern": "block"
+      }
+    }
+  },
+  {
+    "id": "degres-pop",
+    "title": "8. Reconnaître I, IV, V et vi",
+    "summary": "Les 4 accords de la pop à l’oreille.",
+    "content": [
+      "<p>Ces quatre degrés suffisent pour accompagner une grande partie des chansons pop.</p>",
+      "<p><b>I</b> : repos, la « maison ». <b>IV</b> : on s’éloigne, ouvert. <b>V</b> : tension, envie de revenir au I. <b>vi</b> : couleur mineure, plus mélancolique.</p>",
+      "<p>Une cadence I – IV – V – I est jouée d’abord pour situer la tonalité, puis vient l’accord à identifier.</p>"
+    ],
+    "exercise": {
+      "type": "ear",
+      "instructions": "Après la cadence, identifie le degré du dernier accord.",
+      "config": {
+        "mode": "degrees",
+        "degrees": [
+          "I",
+          "IV",
+          "V",
+          "vi"
+        ],
+        "cadence": true
+      },
+      "goal": 8
+    }
+  },
+  {
+    "id": "penta-mineure",
+    "title": "9. La pentatonique mineure",
+    "summary": "La gamme de l’improvisation rock et blues.",
+    "content": [
+      "<p>La pentatonique mineure a <b>5 notes</b> : 1 – ♭3 – 4 – 5 – ♭7. En La : La, Do, Ré, Mi, Sol.</p>",
+      "<p>La première position (« box 1 ») de La mineur se trouve entre les cases 5 et 8. Les toniques (La) sont en orange.</p>",
+      "<p>Clique sur les notes pour les entendre, puis joue la gamme en montant et en descendant sur ta guitare, une note par temps.</p>"
+    ],
+    "exercise": {
+      "type": "manche",
+      "view": "explorer",
+      "instructions": "Affiche les degrés, repère les toniques, puis joue la gamme sur ta guitare.",
+      "config": {
+        "display": "scale",
+        "root": 9,
+        "scale": "pentaMin",
+        "labels": "degrees",
+        "frets": 15
+      }
+    }
+  },
+  {
+    "id": "blues-12",
+    "title": "10. Le blues 12 mesures",
+    "summary": "La grille la plus jouée au monde.",
+    "content": [
+      "<p>Grille de 12 mesures : <b>I I I I – IV IV I I – V IV I V</b>. La dernière mesure (V) relance la boucle : c’est le <i>turnaround</i>.</p>",
+      "<p>En blues, on joue souvent des accords de septième (I7, IV7, V7), même sur le I.</p>",
+      "<p>Lance la lecture en La et improvise par-dessus avec la pentatonique mineure de La (leçon 9).</p>"
+    ],
+    "exercise": {
+      "type": "progression",
+      "instructions": "Joue la grille, puis improvise avec la pentatonique de La.",
+      "config": {
+        "tonic": 9,
+        "mode": "major",
+        "progression": "blues-12",
+        "tempo": 80,
+        "pattern": "strum"
+      }
+    }
+  },
+  {
+    "id": "note-partout",
+    "title": "11. Une note partout sur le manche",
+    "summary": "Les octaves pour se repérer.",
+    "content": [
+      "<p>Entre les cases 0 et 12, chaque note apparaît plusieurs fois. Les <b>formes d’octave</b> aident à les retrouver :</p>",
+      "<p>Depuis les cordes de Mi grave et de La : l’octave est <b>2 cordes plus aiguë, 2 cases plus loin</b>. Depuis les cordes de Ré et de Sol : <b>2 cordes plus aiguë, 3 cases plus loin</b> (à cause de l’accordage de la corde de Si).</p>"
+    ],
+    "exercise": {
+      "type": "manche",
+      "view": "quiz",
+      "instructions": "Trouve toutes les positions de la note demandée (cases 0 à 12). Une question est réussie si tu ne fais aucune erreur.",
+      "config": {
+        "mode": "all",
+        "minFret": 0,
+        "maxFret": 12,
+        "naturalsOnly": true,
+        "strings": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "goal": 6
+    }
+  },
+  {
+    "id": "intervalles-2",
+    "title": "12. Oreille : intervalles niveau 2",
+    "summary": "Secondes, tierces, quarte, sixte.",
+    "content": [
+      "<p>On ajoute : <b>seconde majeure</b> (2 demi-tons), <b>tierce mineure</b> (3), <b>quarte juste</b> (5) et <b>sixte majeure</b> (9).</p>",
+      "<p>Les intervalles sont joués en montant, en descendant ou ensemble. La quarte et la quinte se confondent souvent au début : la quarte paraît plus « ouverte » et moins stable.</p>"
+    ],
+    "exercise": {
+      "type": "ear",
+      "instructions": "Sens aléatoire : montant, descendant ou harmonique.",
+      "config": {
+        "mode": "intervals",
+        "intervals": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          9,
+          12
+        ],
+        "direction": "random"
+      },
+      "goal": 15
+    }
+  }
+]
